@@ -5,6 +5,22 @@ export type Category =
   | 'Rolls & Sandwiches'
   | 'Beverages';
 
+export type FoodIconName =
+  | 'Dosa'
+  | 'Disc'
+  | 'Donut'
+  | 'Triangle'
+  | 'Burger'
+  | 'Soup'
+  | 'Burrito'
+  | 'Sandwich'
+  | 'Bowl'
+  | 'CookingPot'
+  | 'RiceBowl'
+  | 'CupSoda'
+  | 'Coffee'
+  | 'GlassWater';
+
 export interface MenuItem {
   id: string;
   name: string;
@@ -18,6 +34,8 @@ export interface MenuItem {
   totalSold: number;
   /** food photo URL */
   image: string;
+  /** distinct lucide icon for this dish */
+  icon: FoodIconName;
 }
 
 export type OrderStatus =

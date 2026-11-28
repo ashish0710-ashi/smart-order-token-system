@@ -18,6 +18,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1668236910320-45de1a0f6f5c'),
+    icon: 'Dosa',
   },
   {
     id: 'm-idli',
@@ -30,6 +31,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1587751370631-3c5b9b8f6f7e'),
+    icon: 'Disc',
   },
   {
     id: 'm-vada',
@@ -42,6 +44,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1606493646619-5c4074aa3b94'),
+    icon: 'Donut',
   },
   {
     id: 'm-samosa',
@@ -54,6 +57,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1601050690597-533946353910'),
+    icon: 'Triangle',
   },
   {
     id: 'm-vadapav',
@@ -66,6 +70,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1606493646619-5c4074aa3b94'),
+    icon: 'Burger',
   },
   {
     id: 'm-pavbhaji',
@@ -78,6 +83,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1606493646619-5c4074aa3b94'),
+    icon: 'Soup',
   },
   {
     id: 'm-paneerroll',
@@ -90,6 +96,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1567188048680-2bf9aa4f6f7e'),
+    icon: 'Burrito',
   },
   {
     id: 'm-sandwich',
@@ -102,6 +109,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1528735602780-2552fd46c7af'),
+    icon: 'Sandwich',
   },
   {
     id: 'm-chole',
@@ -114,6 +122,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1606493646619-5c4074aa3b94'),
+    icon: 'Bowl',
   },
   {
     id: 'm-thali',
@@ -126,6 +135,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1567188048680-2bf9aa4f6f7e'),
+    icon: 'CookingPot',
   },
   {
     id: 'm-friedrice',
@@ -138,6 +148,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1603133872898-945b4e8f8f4f'),
+    icon: 'RiceBowl',
   },
   {
     id: 'm-coldcoffee',
@@ -150,6 +161,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1461023058943-07fcbe16d735'),
+    icon: 'Coffee',
   },
   {
     id: 'm-chai',
@@ -161,7 +173,8 @@ export const SEED_MENU: MenuItem[] = [
     stockCount: 40,
     available: true,
     totalSold: 0,
-    image: img('1599310632283-3c5b8f6f6f7e'),
+    image: img('1599310632283-3c5b8f6f7e'),
+    icon: 'Coffee',
   },
   {
     id: 'm-limesoda',
@@ -174,6 +187,7 @@ export const SEED_MENU: MenuItem[] = [
     available: true,
     totalSold: 0,
     image: img('1556679343-c7306c1976bc'),
+    icon: 'GlassWater',
   },
 ];
 

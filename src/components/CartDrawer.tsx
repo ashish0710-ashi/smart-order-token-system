@@ -16,6 +16,7 @@ import {
 import type { CartLine, MenuItem, PaymentMethod } from '../types';
 import { Drawer } from './Drawer';
 import { KITCHEN_CAPACITY, FESTIVE_OFFER } from '../seed';
+import { FoodThumb } from './FoodThumb';
 import { cn } from '../utils/cn';
 import { formatINR } from '../utils/format';
 
@@ -175,14 +176,9 @@ export function CartDrawer({
                 key={item.id}
                 className="flex items-center gap-3 rounded-xl border border-cream-200 bg-white p-2.5"
               >
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  loading="lazy"
-                  className="h-11 w-11 shrink-0 rounded-lg object-cover"
-                  onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).style.display = 'none';
-                  }}
+                <FoodThumb
+                  item={item}
+                  className="h-11 w-11 rounded-lg"
                 />
                 <div className="min-w-0 flex-1">
                   <div className="truncate text-sm font-semibold text-ink">{item.name}</div>

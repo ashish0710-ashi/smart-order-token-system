@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Clock, Flame, Minus, Plus } from 'lucide-react';
 import type { MenuItem } from '../types';
 import { CATEGORY_STYLES } from './categoryStyles';
+import { getFoodIcon } from './foodIcons';
 import { cn } from '../utils/cn';
 import { formatINR } from '../utils/format';
 
@@ -14,7 +15,8 @@ interface FoodCardProps {
 
 export function FoodCard({ item, qty, onInc, onDec }: FoodCardProps) {
   const style = CATEGORY_STYLES[item.category];
-  const Icon = style.icon;
+  const CatIcon = style.icon;
+  const ItemIcon = getFoodIcon(item.icon);
   const out = !item.available || item.stockCount <= 0;
   const low = !out && item.stockCount <= 5;
   const [imgOk, setImgOk] = useState(true);
@@ -43,10 +45,12 @@ export function FoodCard({ item, qty, onInc, onDec }: FoodCardProps) {
           </>
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-ink/55 via-ink/10 to-transparent" />
+        {/* distinct dish icon badge — always visible */}
         <div className="absolute left-3 top-3 grid h-9 w-9 place-items-center rounded-xl bg-white/25 text-white backdrop-blur-sm">
-          <Icon className="h-5 w-5" />
+          <ItemIcon className="h-5 w-5" />
         </div>
-        <span className="absolute bottom-2.5 left-3 rounded-full bg-white/85 px-2.5 py-0.5 text-[11px] font-bold text-ink backdrop-blur-sm">
+        <span className="absolute bottom-2.5 left-3 inline-flex items-center gap-1 rounded-full bg-white/85 px-2.5 py-0.5 text-[11px] font-bold text-ink backdrop-blur-sm">
+          <CatIcon className="h-3 w-3" />
           {item.category}
         </span>
         {out && (
